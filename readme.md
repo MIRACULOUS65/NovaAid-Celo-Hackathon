@@ -11,6 +11,12 @@
 [![Firebase](https://img.shields.io/badge/Firebase-10.0-orange)](https://firebase.google.com/)
 
 ---
+## 🎥 NovaAid Demo
+
+[![NovaAid Demo Video](./FRONTEND/UI%20COMPONENTS/pi/image.png)](https://drive.google.com/file/d/1nMlk7Khp2_ZYy4xkIjvax1Xvjtw0g_RG/view?usp=sharing)
+
+▶️ **[Watch Demo Video on Google Drive](https://drive.google.com/file/d/1nMlk7Khp2_ZYy4xkIjvax1Xvjtw0g_RG/view?usp=sharing)**
+
 
 ## 📜 Smart Contract Deployed
 
